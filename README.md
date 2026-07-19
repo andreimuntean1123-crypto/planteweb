@@ -2,8 +2,16 @@
 
 Prezentare 3D interactivă (16:9) a casei **UnicăSuți** — Muntean's Home.
 
-- **Vizionează online:** https://andreimuntean1123-crypto.github.io/planteweb/
-- **Descarcă (.pptx):** [UnicaSuti-Munteans-Home-3D.pptx](./UnicaSuti-Munteans-Home-3D.pptx)
+## Vizionează online (GitHub Pages)
+După ce activezi Pages o singură dată, prezentarea va fi live la:
+**https://andreimuntean1123-crypto.github.io/planteweb/**
 
-Navigare: săgeți ← →, click pe margini, redare automată, ecran complet (F).
-Se publică automat prin GitHub Actions (`.github/workflows/pages.yml`).
+Activare (un singur clic, o singură dată):
+`Settings` → `Pages` → **Source: Deploy from a branch** → Branch: **main** / **/(root)** → **Save**.
+În ~1 minut linkul de mai sus devine activ și îl poți trimite oricui.
+
+## Descarcă (.pptx)
+[UnicaSuti-Munteans-Home-3D.pptx](./UnicaSuti-Munteans-Home-3D.pptx)
+
+## Navigare
+Săgeți ← →, click pe marginile slide-ului, redare automată (▶), ecran complet (F), swipe pe telefon.
